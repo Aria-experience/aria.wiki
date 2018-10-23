@@ -12,6 +12,13 @@
 
 ![30 Seconds of Glory](https://sa-media-2018.s3.amazonaws.com/media/images/30seconds_FbRUpS4.original.png)
 
+#### Award Categories
+* Best Use of Data
+* Best Use of Hardware
+* Best Mission Concept
+* Galactic Impact
+* Most Inspirational
+* Best Use of Science!
 
 #### Judging Criteria
 * Impact: How much impact (quality and quantity) can this project have? Does it solve a big problem or a little problem? Will it inspire or help many, or a few?
