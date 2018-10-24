@@ -28,5 +28,16 @@
 * Presentation: How well did the team communicate their project? Were they effective in telling the story of the project: the challenge, the solution, and why it is important?
 
 #### [2017 Awards & Recognitions](https://2017.spaceappschallenge.org/awards/)
-* [Global Nominees & Finalists](https://2017.spaceappschallenge.org/awards/global-nominees)
-* [People's Choice Finalists](https://2017.spaceappschallenge.org/vote/finalists)
+* **[Global Nominees & Finalists](https://2017.spaceappschallenge.org/awards/global-nominees)**
+	* **Winners** 
+		* [GROVR](https://2017.spaceappschallenge.org/challenges/earth-and-us/live-smart/teams/grovr/project) - Most Inspirational
+		* [HALA](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/hala-1/project) - Best Use of Hardware
+		* [POLLEN ALERT: THE ALLERGEN COMPASS](https://2017.spaceappschallenge.org/challenges/our-ecological-neighborhood/trace-invaders/teams/lemon-py-1/project) - TRACE INVADERS
+1/project)
+		* [RADAWAY](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/mayday-mayday-mayday/teams/radaway/project) - Galactic Impact
+		* [Space Bar](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/when-landslides-strike/teams/space-bar/project) - Best Mission Concept
+		* [NestFold](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/nestfold/project) - Global peoples choice
+	* **Finalists**
+		* [3D NASA](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/3dnasa/project)
+		* [4 Dummies](https://2017.spaceappschallenge.org/challenges/ideate-and-create/earth-cool/teams/4-dummies-
+* **[People's Choice Finalists](https://2017.spaceappschallenge.org/vote/finalists)**
