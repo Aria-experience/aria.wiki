@@ -4,7 +4,7 @@
 
 ## Jennifer Watanabe
 
-[Your bio here]
+I like space. Space is kewl
 
 ## Melissa Ugas
 
