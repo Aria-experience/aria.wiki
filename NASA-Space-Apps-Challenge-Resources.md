@@ -28,7 +28,7 @@
 * Presentation: How well did the team communicate their project? Were they effective in telling the story of the project: the challenge, the solution, and why it is important?
 
 #### [2017 Awards & Recognitions](https://2017.spaceappschallenge.org/awards/)
-* **[Global Nominees & Finalists](https://2017.spaceappschallenge.org/awards/global-nominees)**
+* **[Global Nominees, Winners, & Finalists](https://2017.spaceappschallenge.org/awards/global-nominees)**
 	* **Winners** 
 		* [GROVR](https://2017.spaceappschallenge.org/challenges/earth-and-us/live-smart/teams/grovr/project) - Most Inspirational
 		* [HALA](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/hala-1/project) - Best Use of Hardware
@@ -39,4 +39,24 @@
 		* [NestFold](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/nestfold/project) - Global peoples choice
 	* **Finalists**
 		* [3D NASA](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/3dnasa/project)
+		* [4 Dummies](https://2017.spaceappschallenge.org/challenges/ideate-and-create/earth-cool/teams/4-dummies-1)
+		* [Ampere Energy](https://2017.spaceappschallenge.org/challenges/earth-and-us/you-are-my-sunshine/teams/amper-energies)
+		* [H.O.M.E. LAB (HEXAGONAL OPEN MODULAR ENVIRONMENT)](https://2017.spaceappschallenge.org/challenges/ideate-and-create/small-spaces-big-ideas/teams/beespace/project)
+		* [CLIMATE GO](https://2017.spaceappschallenge.org/challenges/our-ecological-neighborhood/our-planet-our-home/teams/climate-go-2/project)
+		* [GENEX](https://2017.spaceappschallenge.org/challenges/our-ecological-neighborhood/where-genes-flow/teams/codon/project)
+		* [SAVING THE WOODS](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/delta/project)
+		* [FIREFLY](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/firefly/project)
+		* [HELIOX](https://2017.spaceappschallenge.org/challenges/earth-and-us/you-are-my-sunshine/teams/heliox/project)
+		* [JUNO RADIO](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/juno-radio/project)
+		* [MAGICCONCH](https://2017.spaceappschallenge.org/challenges/earth-and-us/lets-go-beach/teams/magic-conch/project)
+		* [PROJECT HÁBITAR](https://2017.spaceappschallenge.org/challenges/ideate-and-create/small-spaces-big-ideas/teams/pulsar-research-development-1/project)
+		* [PROXIMA DECISION SUPPORT SYSTEM FOR ENERGY MANAGEMENT](https://2017.spaceappschallenge.org/challenges/earth-and-us/you-are-my-sunshine/teams/proxima/project)
+		* [EARTH TREK](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/satrek/project)
+		* [SEEK DICTIONARY (BETA)](https://2017.spaceappschallenge.org/challenges/ideate-and-create/dictionary-earth/teams/seek-international-global-delivery-pod/project)
+		* [FIREDRONES](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/shc/project)
+		* [SPACEDICTIONARY](https://2017.spaceappschallenge.org/challenges/ideate-and-create/dictionary-earth/teams/space-chimps/project)
+		* [RAHHALA رحّاله](https://2017.spaceappschallenge.org/challenges/earth-and-us/pilots-plus/teams/the-perfect-team/project)
+		* [SMART BALL EXTINGUISHER](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/tvf/project)
+		* [WASTENOT](https://2017.spaceappschallenge.org/challenges/earth-and-us/whats-dinner/teams/wastenot/project)
+
 * **[People's Choice Finalists](https://2017.spaceappschallenge.org/vote/finalists)**
