@@ -2,9 +2,9 @@
 
 [Your bio here]
 
-## Jennifer Watanabe
+## [Jennifer Watanabe](https://github.com/jentoobento)
 
-I like space. Space is kewl
+Background in the arts. Currently web developer. Excited to merge science and art.
 
 ## Melissa Ugas
 
