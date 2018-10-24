@@ -39,5 +39,4 @@
 		* [NestFold](https://2017.spaceappschallenge.org/challenges/warning-danger-ahead/and-you-can-help-fight-fires/teams/nestfold/project) - Global peoples choice
 	* **Finalists**
 		* [3D NASA](https://2017.spaceappschallenge.org/challenges/ideate-and-create/1d-2d-3d-go/teams/3dnasa/project)
-		* [4 Dummies](https://2017.spaceappschallenge.org/challenges/ideate-and-create/earth-cool/teams/4-dummies-
 * **[People's Choice Finalists](https://2017.spaceappschallenge.org/vote/finalists)**
