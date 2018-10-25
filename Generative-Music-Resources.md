@@ -25,6 +25,7 @@
 * [MusicVAE: Creating a palette for musical scores with machine learning.](https://magenta.tensorflow.org/music-vae)
 
 ## Interesting Projects
+* [toneJS demos](https://tonejs.github.io/demos)
 * [beact](https://github.com/vibertthio/beact)
 	* [Demo](https://beact.herokuapp.com/)
 * [Drum Machine with React and Tone.js](https://codepen.io/bbx/pen/zLybde)
@@ -35,3 +36,5 @@
 * [jazz.computer](http://jazz.computer/)
 * [odra](https://odra.city/iobubu) - amazing 3d + audio generator
 	* [odra github](https://github.com/marpi/odra)
+* [solarbeat](http://www.whitevinyldesign.com/solarbeat/) - solar system via sound
+* [block-cords](http://dev.abe.sh/block-chords/)
