@@ -24,6 +24,9 @@
 * [MusicVAE: Creating a palette for musical scores with machine learning.](https://magenta.tensorflow.org/music-vae)
 
 ## Interesting Projects
+* [beact](https://github.com/vibertthio/beact)
+	* [Demo](https://beact.herokuapp.com/)
+* [Drum Machine with React and Tone.js](https://codepen.io/bbx/pen/zLybde)
 * [UpDown](https://github.com/tambien/UpDown) - ToneJS & Three.js
 * [MusicProg](https://github.com/alpha-san/MusicProg) - ToneJS, Tonal, MididWriter
 * [image.midi](https://github.com/mverzakov/image.midi?files=1)
