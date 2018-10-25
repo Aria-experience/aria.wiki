@@ -13,6 +13,7 @@
 * [Generative Music with Javascript & Web Audio](https://teropa.info/generative-music-slides/#/title)
 * [JavaScript Systems Music - Learning Web Audio by Recreating The Works of Steve Reich and Brian Eno](https://teropa.info/blog/2016/07/28/javascript-systems-music.html#setting-up-musicforairports-js)
 	* [Music for Airports](https://github.com/teropa/musicforairports.js)
+* [Recreating Legendary 8-bit Games Music with the Web Audio API](https://kristuff.fr/feeds/item/1290)
 
 ## Other JS Music Libs
 * [The Living Thing / Notebooks : Javascript audio](https://livingthing.danmackinlay.name/javascript_audio.html) - Great list of music libraries
@@ -31,3 +32,6 @@
 * [MusicProg](https://github.com/alpha-san/MusicProg) - ToneJS, Tonal, MididWriter
 * [image.midi](https://github.com/mverzakov/image.midi?files=1)
 * [Blokdust](https://blokdust.com/)
+* [jazz.computer](http://jazz.computer/)
+* [odra](https://odra.city/iobubu) - amazing 3d + audio generator
+	* [odra github](https://github.com/marpi/odra)
