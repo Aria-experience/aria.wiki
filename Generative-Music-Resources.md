@@ -1,6 +1,7 @@
 ## ToneJS
 * [ToneJS](https://tonejs.github.io/)
 
+* [Browser Funk: An Introduction to Tone.js](https://medium.com/@makejusich/browser-funk-an-introduction-to-tone-js-270a6da8ff02)
 * [Playing with Tone.js](https://beta.observablehq.com/@tmcw/playing-with-tone-js)
 * [Basics of Making Music with Tone.js](https://medium.com/@lukepura/basics-of-making-music-with-tone-js-5b294a92b240)
 * Music Theory with ToneJS
