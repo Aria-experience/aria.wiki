@@ -4,7 +4,7 @@
 Advocate for underserved youth, animals and nature.\
 I am passionate about helping others and providing solutions.<br/> 
 I am student of my breath. I am a student of my body.  I am a student of life.<br/> 
-When I'm not out hacking, You can find me moving around to the rythm of salsa or talking to my pet plants.\ 
+When I'm not out hacking, You can find me moving around to the rythm of salsa or talking to my pet plants.<br/> 
 My goal in life: I strive to be the person my dog thinks I am.\
 QOD: "To Infinity & Beyond!!" - Buzz Lightyear
 
