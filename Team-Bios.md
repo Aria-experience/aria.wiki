@@ -12,7 +12,7 @@ QOD: "To Infinity & Beyond!!" - Buzz Lightyear
 
 Background in the arts. Currently web developer. Excited to merge science and art.
 
-## Melissa Ugas
+## [Melissa Ugas](https://github.com/melugas)
 
 Technologist and creator. An advocate for human rights, environmental justice, and immigrant rights. Other passions include indulging in local foodscapes, art+music, and expanding my collection of plants and succulents. 
 
