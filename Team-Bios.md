@@ -18,6 +18,4 @@ Technologist and creator. An advocate for human rights, environmental justice, a
 
 ## Orestis Herodotou
 
-[Your bio here]
-
-@digitaltopo
+I'm a life long learner that's passionate about the intersection of technology, education, environmentalism. I have a background in design and software engineering, and I am fascinated with remote sensing, geospatial insights, and space explorartion. When I'm not coding, you can find me sailing or enjoying our planet while backpacking in the mountains.
