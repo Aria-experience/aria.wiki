@@ -16,6 +16,6 @@ Background in the arts. Currently web developer. Excited to merge science and ar
 
 Technologist and creator. An advocate for human rights, environmental justice, and immigrant rights. Other passions include indulging in local foodscapes, art+music, and expanding my collection of plants and succulents. 
 
-## Orestis Herodotou
+## [Orestis Herodotou](https://github.com/digitaltopo)
 
 I'm a life long learner that's passionate about the intersection of technology, education, environmentalism. I have a background in design and software engineering, and I am fascinated with remote sensing, geospatial insights, and space explorartion. When I'm not coding, you can find me sailing or enjoying our planet while backpacking in the mountains.
