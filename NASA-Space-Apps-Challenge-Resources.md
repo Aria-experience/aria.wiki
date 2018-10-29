@@ -1,6 +1,7 @@
 ## 2018 Space Apps Challenge Resources
 * [2018 NASA Space Apps Challenge Website](https://2018.spaceappschallenge.org)
 * [Aria Team Page](https://2018.spaceappschallenge.org/challenges/help-others-discover-earth/artify-earth/teams/aria-earthmoog/project)
+	* [Aria Presentation from Pasadena Hackathon](https://docs.google.com/presentation/d/1jBGTmHmpr6NbrLcd_yToVDo9d79XR9guWfmwJzNaEmQ/edit?usp=sharing)
 * [Artify the Earth Challenge](https://2018.spaceappschallenge.org/challenges/help-others-discover-earth/artify-earth/details)
 * [Pasadena, CA Hackathon Website](https://2018.spaceappschallenge.org/locations/pasadena)
 	* Slack: [nasaspaceappspasadena.slack.com](nasaspaceappspasadena.slack.com)
